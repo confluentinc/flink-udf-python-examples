@@ -602,11 +602,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "3.20.0"
+version = "4.3.0"
 source = { registry = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/" }
-sdist = { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/filelock/3.20.0/filelock-3.20.0.tar.gz", hash = "sha256:711e943b4ec6be42e1d4e6690b48dc175c822967466bb31c0c293f34334c13f4", size = 18922, upload-time = "2025-10-08T18:03:50.056Z" }
+sdist = { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/filelock/4.3.0/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/filelock/3.20.0/filelock-3.20.0-py3-none-any.whl", hash = "sha256:339b4732ffda5cd79b13f4e2711a31b0365ce445d95d243bb996273d072546a2", size = 16054, upload-time = "2025-10-08T18:03:48.35Z" },
+    { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/filelock/4.3.0/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
