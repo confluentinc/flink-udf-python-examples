@@ -1221,7 +1221,7 @@ wheels = [
 
 [[package]]
 name = "requests"
-version = "2.32.4"
+version = "2.33.0"
 source = { registry = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/" }
 dependencies = [
     { name = "certifi" },
@@ -1229,9 +1229,9 @@ dependencies = [
     { name = "idna" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/requests/2.32.4/requests-2.32.4.tar.gz", hash = "sha256:27d0316682c8a29834d3264820024b62a36942083d52caf2f14c0591336d3422", size = 135258, upload-time = "2025-06-09T16:43:07.34Z" }
+sdist = { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/requests/2.33.0/requests-2.33.0.tar.gz", hash = "sha256:c7ebc5e8b0f21837386ad0e1c8fe8b829fa5f544d8df3b2253bff14ef29d7652", size = 134232, upload-time = "2026-03-25T15:10:41.586Z" }
 wheels = [
-    { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/requests/2.32.4/requests-2.32.4-py3-none-any.whl", hash = "sha256:27babd3cda2a6d50b30443204ee89830707d396671944c998b5975b031ac2b2c", size = 64847, upload-time = "2025-06-09T16:43:05.728Z" },
+    { url = "https://confluent-524708692776.d.codeartifact.us-west-2.amazonaws.com/pypi/confluent-python/simple/requests/2.33.0/requests-2.33.0-py3-none-any.whl", hash = "sha256:3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b", size = 65017, upload-time = "2026-03-25T15:10:40.382Z" },
 ]
 
 [[package]]
